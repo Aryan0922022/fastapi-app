@@ -9,7 +9,7 @@ import re
 import os
 
 api = "f47d320b26165a6764802b3f2309207d"
-base_url = os.getenv('BASE_URL', 'https://trakerxo.xyz/admin_api/v1')
+base_url = os.getenv('BASE_URL', 'http://5.223.54.128/admin_api/v1')
 api_headers = {
  "Api-Key": api
 }
